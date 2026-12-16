@@ -84,11 +84,6 @@ ninja.data = [{
           description: "In collaboration with Emilie Caspar, Damien Brevers and Claus Lamm",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ECOSOC_project/";
-            },},{id: "teachings-introduction-to-machine-learning",
-          title: 'Introduction to Machine Learning',
-          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/teachings/introduction-to-machine-learning/";
             },},{
         id: 'social-email',
         title: 'email',
