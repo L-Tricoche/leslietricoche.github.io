@@ -74,12 +74,7 @@ ninja.data = [{
           section: "News",},{id: "news-happy-to-share-with-you-this-new-published-paper-in-journal-of-environmental-psychology-choosing-others-or-the-environment-neurocognitive-evidence-for-moral-conflict-and-prioritization-of-prosocial-over-pro-environmental-values-in-young-adults-deciduous-tree-herb",
           title: 'Happy to share with you this new published paper in Journal of Environmental...',
           description: "",
-          section: "News",},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-bd-inscience-inserm-project",
+          section: "News",},{id: "projects-bd-inscience-inserm-project",
           title: 'BD InScience INSERM project',
           description: "My PhD work was adapted into a comic book format.",
           section: "Projects",handler: () => {
